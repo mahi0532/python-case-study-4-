@@ -1,0 +1,11 @@
+import os
+
+class ToDoNotesBuilder:
+    def __init__(self, filename="tasks.txt"):
+        self.filename = filename
+        # Create file if not exists
+        if not os.path.exists(self.filename):
+            with open(self.filename, "w") as f:
+                pass
+
+    def add
